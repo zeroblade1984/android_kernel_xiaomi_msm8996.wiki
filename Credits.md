@@ -7,7 +7,7 @@ This release would never be possible without the help ,support and sources of th
 * My neighbor for sharing his connection
 * Andreilux(wonderful app)
 * All contributors to Linux mainline
-* All Kernel devs from XDA (faux123, Myfluxi, showp1984, Savoca, stratosk and many more!!)
+* All Kernel devs from XDA (faux123, Myfluxi, showp1984, Savoca, stratosk, sys01 and many more!!)
 * Xiaomi for the source and wonderful device
 * Eagleeyetom(his wonderful guide on Git)
 * To all those who donated from the bottom of their pockets and hearts
