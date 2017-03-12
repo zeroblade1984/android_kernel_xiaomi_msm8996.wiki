@@ -8,7 +8,7 @@ I would not be at fault if something weird beyond my test results happen to your
 # **SUPPORT & SHARING POLICY**
 I am making this **clear** and thus **final**..
 
-* I would like to emphasis this clearly..i **do not** support any development/support activity **OUTSIDE** XDA..only activities involving the OnePlus 3 Thread, the post of users there, ROM's that are reported to be posted there will be entertained..any activity, ROM or development outside XDA will be just ignored..
+* I would like to emphasis this clearly..i **do not** support any development/support activity **OUTSIDE** XDA..only activities involving the Xiaomi Mi5 Thread, the post of users there, ROM's that are reported to be posted there will be entertained..any activity, ROM or development outside XDA will be just ignored..
 * Support will always be lenient to **Official OTA releases**..
 * If you want to use some parts of my releases such as scripts tweaks etc etc etc..please ask my permission beforehand and always give proper credit..
 
